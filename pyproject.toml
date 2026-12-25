@@ -1,0 +1,24 @@
+[project]
+name = "langchain-rag-copilot"
+version = "0.1.0"
+description = "Interview-ready pure LangChain On-Demand RAG & Tool-Calling Copilot (no LangGraph)"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain==1.7.1",
+    "langchain-core>=0.3.0",
+    "langchain-groq>=0.3.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+    "langchain-text-splitters>=1.2.0",
+    "langchain-community>=0.4.2",
+    "langchain-huggingface>=1.3.0",
+    "sentence-transformers>=6.3.0",
+    "faiss-cpu>=1.16.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
